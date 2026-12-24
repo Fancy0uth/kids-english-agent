@@ -1,0 +1,10 @@
+fastapi>=0.116,<1
+uvicorn>=0.35,<1
+websockets>=15,<18
+pydantic-settings>=2.5,<3
+httpx>=0.27,<1
+openai>=1.50,<4
+SQLAlchemy[asyncio]>=2.0,<3
+aiosqlite>=0.20,<1
+pytest>=8,<10
+pytest-asyncio>=0.24,<2
